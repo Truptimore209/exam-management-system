@@ -1,0 +1,185 @@
+/* ===== RESET ===== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== BODY ===== */
+body{
+    background: linear-gradient(120deg, #e0f2fe, #f8fafc);
+    min-height:100vh;
+    padding:30px;
+    color:#1f2933;
+}
+
+/* ===== HEADINGS ===== */
+h2, h3{
+    text-align:center;
+    margin-bottom:20px;
+    color:#0f172a;
+}
+
+/* ===== LINKS ===== */
+a{
+    text-decoration:none;
+    color:#2563eb;
+    font-weight:500;
+}
+a:hover{
+    text-decoration:underline;
+}
+
+/* ===== CONTAINER ===== */
+.container{
+    max-width:1100px;
+    margin:auto;
+}
+
+/* ===== FORM CARD ===== */
+form{
+    background:#ffffff;
+    width:350px;
+    margin:30px auto;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* ===== INPUTS ===== */
+input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #cbd5e1;
+    border-radius:8px;
+    font-size:14px;
+}
+input:focus{
+    outline:none;
+    border-color:#2563eb;
+}
+
+/* ===== BUTTON ===== */
+button{
+    width:100%;
+    padding:12px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:15px;
+    cursor:pointer;
+    transition:0.3s;
+}
+button:hover{
+    background:#1e40af;
+}
+
+/* ===== DASHBOARD ===== */
+.dashboard{
+    background:#ffffff;
+    max-width:700px;
+    margin:30px auto;
+    padding:25px;
+    border-radius:14px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* ===== DASHBOARD LINKS ===== */
+.dashboard a{
+    display:block;
+    padding:12px 15px;
+    margin:10px 0;
+    background:#f1f5f9;
+    border-radius:8px;
+    color:#0f172a;
+    font-weight:500;
+    transition:0.3s;
+}
+.dashboard a:hover{
+    background:#2563eb;
+    color:white;
+}
+
+/* ===== TABLE ===== */
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    margin-top:20px;
+    border-radius:10px;
+    overflow:hidden;
+}
+th, td{
+    padding:12px;
+    text-align:left;
+}
+th{
+    background:#2563eb;
+    color:white;
+}
+tr:nth-child(even){
+    background:#f1f5f9;
+}
+
+/* ===== STATUS BADGES ===== */
+.status{
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:600;
+}
+.pending{
+    background:#fef3c7;
+    color:#92400e;
+}
+.approved{
+    background:#dcfce7;
+    color:#166534;
+}
+
+/* ===== HALL TICKET ===== */
+.hall-ticket{
+    max-width:500px;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:14px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+    text-align:center;
+}
+.hall-ticket h2{
+    color:#1d4ed8;
+    margin-bottom:15px;
+}
+.hall-ticket p{
+    font-size:15px;
+    margin:8px 0;
+}
+
+/* ===== HOME PAGE ===== */
+.home{
+    text-align:center;
+    margin-top:100px;
+}
+.home a{
+    display:inline-block;
+    margin:15px;
+    padding:14px 25px;
+    background:#2563eb;
+    color:white;
+    border-radius:30px;
+    font-size:16px;
+}
+.home a:hover{
+    background:#1e40af;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:600px){
+    form, .dashboard, .hall-ticket{
+        width:90%;
+    }
+}
